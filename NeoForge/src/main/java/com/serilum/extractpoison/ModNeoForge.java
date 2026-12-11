@@ -1,7 +1,7 @@
 package com.serilum.extractpoison;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.extractpoison.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.extractpoison.neoforge.events.NeoForgePoisonEvent;
 import com.serilum.extractpoison.util.Reference;

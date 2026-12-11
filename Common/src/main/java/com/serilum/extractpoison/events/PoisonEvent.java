@@ -1,7 +1,7 @@
 package com.serilum.extractpoison.events;
 
-import com.natamus.collective.functions.EntityFunctions;
-import com.natamus.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.ItemFunctions;
 import com.serilum.extractpoison.config.ConfigHandler;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionHand;
